@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Data lokal WarungKit — jangan pernah commit data warung asli
+*.db
+*.db-journal
+*.db-wal
+.warungkit/
+
+# Ekspor CSV hasil pemakaian
+*.csv
+!examples/contoh-menu.csv
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
